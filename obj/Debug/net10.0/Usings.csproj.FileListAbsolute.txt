@@ -1,0 +1,15 @@
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\Usings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\Usings.AssemblyInfoInputs.cache
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\Usings.AssemblyInfo.cs
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\Usings.csproj.CoreCompileInputs.cache
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\Usings.sourcelink.json
+C:\Users\Yousif\Desktop\Projects\PatternMatching\bin\Debug\net10.0\Usings.exe
+C:\Users\Yousif\Desktop\Projects\PatternMatching\bin\Debug\net10.0\Usings.deps.json
+C:\Users\Yousif\Desktop\Projects\PatternMatching\bin\Debug\net10.0\Usings.runtimeconfig.json
+C:\Users\Yousif\Desktop\Projects\PatternMatching\bin\Debug\net10.0\Usings.dll
+C:\Users\Yousif\Desktop\Projects\PatternMatching\bin\Debug\net10.0\Usings.pdb
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\Usings.dll
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\refint\Usings.dll
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\Usings.pdb
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\Usings.genruntimeconfig.cache
+C:\Users\Yousif\Desktop\Projects\PatternMatching\obj\Debug\net10.0\ref\Usings.dll
