@@ -18,7 +18,7 @@ class Program
         string path = "data/dna.100MB";
         Stopwatch stopWatch = new Stopwatch();
 
-        //string data = File.ReadAllText(path);
+        string data = File.ReadAllText(path);
 
 
         stopWatch.Start();
@@ -26,6 +26,8 @@ class Program
         Console.WriteLine(data);
         var seconds = stopWatch.ElapsedMilliseconds / 1000; 
         Console.WriteLine($"Brute force ran in {seconds} seconds");
+
+        stopWatch.Stop(); 
 
 
 
