@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PatternMatching")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f12d379abf9a1d498c311fa497de43b962a33d7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ffe9bba111f9a15c3d1f1be66692785f2a7cac6")]
 [assembly: System.Reflection.AssemblyProductAttribute("PatternMatching")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PatternMatching")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
